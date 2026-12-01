@@ -2,7 +2,7 @@
 
 **From seed to settlement.**
 
-TerraPop is a dependency-free Rust library for simulating agriculture, food systems and population. It connects decisions on a field, in a pantry and at a household without requiring a game engine.
+TerraPop is a dependency-free Rust library for simulating agriculture, food systems and population. It connects decisions in fields, pantries and households through explicit inputs and outputs.
 
 **Research preview** · Rust 2024 · Offline examples
 
