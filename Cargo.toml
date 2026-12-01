@@ -1,0 +1,13 @@
+[package]
+name = "terrapop"
+version = "0.1.0"
+edition = "2024"
+publish = false
+description = "Deterministic harvest and food-system simulation primitives"
+repository = "https://github.com/Craffo/TerraPop"
+readme = "README.md"
+keywords = ["agriculture", "simulation", "demography", "food", "rust"]
+categories = ["science", "simulation"]
+
+[lib]
+path = "src/lib.rs"
