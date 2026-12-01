@@ -6,7 +6,7 @@ TerraPop is a dependency-free Rust library for simulating agriculture, food syst
 
 **Research preview** · Rust 2024 · Offline examples
 
-[Quick start](#quick-start) · [Examples](#examples) · [Model boundaries](#model-boundaries) · [Contributing](CONTRIBUTING.md)
+[Quick start](#quick-start) · [Examples](#examples) · [Model boundaries](#model-boundaries) · [Scientific references](docs/references.md) · [Contributing](CONTRIBUTING.md)
 
 ## Follow the food
 
